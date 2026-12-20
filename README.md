@@ -1,4 +1,4 @@
-# Road files for the Fringe app
+# Road and water files for the Fringe app
 
 Contains information from OpenStreetMap, © OpenStreetMap contributors.
 <https://www.openstreetmap.org/copyright>
